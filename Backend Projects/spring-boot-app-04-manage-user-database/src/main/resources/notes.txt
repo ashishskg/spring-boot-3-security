@@ -1,0 +1,4 @@
+Check the customer table for user and password
+
+user: user@test.com
+password for admin is : userwelove@12345

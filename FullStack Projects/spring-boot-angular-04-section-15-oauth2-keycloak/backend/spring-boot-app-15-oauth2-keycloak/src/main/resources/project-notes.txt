@@ -1,0 +1,20 @@
+This is the Spring boot project for the application.
+It includes the following features:
+- User authentication and authorization
+- RESTful API endpoints
+
+This application authenticate the following endpoint /myAccount, /myBalance, /myLoans, myCards.
+
+This application does not authenticate the following endpoint /notices, /contact, /register.
+
+The application uses Spring Security for securing the endpoints and managing user roles.
+formLogin() and httpBasic() are used for authentication.
+
+http://localhost:8080/myAccount
+http://localhost:8080/myBalance
+http://localhost:8080/myLoans
+http://localhost:8080/myCards
+http://localhost:8080/notices
+http://localhost:8080/contact
+
+
